@@ -1,0 +1,7 @@
+README.md
+setup.py
+stock_analyser.egg-info/PKG-INFO
+stock_analyser.egg-info/SOURCES.txt
+stock_analyser.egg-info/dependency_links.txt
+stock_analyser.egg-info/requires.txt
+stock_analyser.egg-info/top_level.txt

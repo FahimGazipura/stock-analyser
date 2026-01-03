@@ -1,0 +1,9 @@
+streamlit>=1.28.0
+pandas
+numpy
+yfinance
+plotly
+altair
+scikit-learn
+sqlite3
+requests
